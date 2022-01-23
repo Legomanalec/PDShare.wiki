@@ -12,7 +12,7 @@ PDShare allows users to live share PDF documents amongst many users. When the as
 
 ## Wire Frame:
 
-<img src="https://github.com/Legomanalec/PDShare/blob/master/Documentation/WireFrame.jpeg" width="500" height="800" />
+<img src="https://github.com/Legomanalec/PDShare/blob/master/Documentation/WireFrame.jpg" width="500" height="800" />
 
 ## Use Case:
 
