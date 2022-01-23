@@ -6,7 +6,7 @@ PDShare allows users to live share PDF documents amongst many users. When the as
 
 ## App Navigation:
 
-<img src="https://github.com/Legomanalec/PDShare/blob/master/Documentation/ezgif.com-gif-maker.gif" width="205" height="400" />
+<img src="https://github.com/Legomanalec/PDShare/blob/master/Documentation/Navigation.gif" width="205" height="400" />
 
 
 
